@@ -1,25 +1,25 @@
 {
-  "timestamp": "2026-12-27T15:23:27.710108",
+  "timestamp": "2026-12-27T20:39:23.164511",
   "github_mirror_clean": {
-    "hy2": 16,
-    "hysteria2": 44,
-    "ss": 4644,
-    "trojan": 1980,
-    "vless": 16625,
-    "vmess": 202
+    "hy2": 15,
+    "hysteria2": 48,
+    "ss": 4656,
+    "trojan": 1964,
+    "vless": 16653,
+    "vmess": 203
   },
   "ru_sni_filtered": {
-    "hy2": 7,
-    "hysteria2": 7,
+    "hy2": 8,
+    "hysteria2": 6,
     "ss": 1,
     "trojan": 13,
-    "vless": 1616,
+    "vless": 1591,
     "vmess": 0
   },
   "totals": {
-    "clean": 23511,
-    "ru_sni": 1644,
-    "filter_rate": 6.99
+    "clean": 23539,
+    "ru_sni": 1619,
+    "filter_rate": 6.88
   },
   "new_cf_added": 50
 }
