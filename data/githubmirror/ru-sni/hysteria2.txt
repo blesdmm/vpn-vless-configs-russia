@@ -1,9 +1,9 @@
 hysteria2://github.com/Alvin9999-newpac/fanqiang@62.210.147.2:43115?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7FR_535%7C10.2MB%2Fs%7CR002-260618%2001 | 5ms
-hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443/?insecure=1&sni=vk.com#4FreeIran-54593dfc2e | 81ms
-hysteria2://7afc60e328294e377a62701d4678e4d0@129.153.202.120:443?insecure=1&sni=www.bing.com#%F0%9F%87%BA%F0%9F%87%B8US_107%7C2.5MB%2Fs%7CA004-260618%20%5B8de2e7e17e56%5D | 82ms
-hysteria2://usqmqUKJFIlCmvkCNSY64L3k@8.209.247.109:443?insecure=1&sni=bing.com#%F0%9F%87%AF%F0%9F%87%B5JP_91%7C747KB%2Fs%7CM003-260806%20%5Bb70bcdb1de3d%5D | 160ms
-hysteria2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?insecure=1&sni=maps.google.com#%F0%9F%87%B3%F0%9F%87%B1NL_129%7C541KB%2Fs%7CA004-260618%20%5B37334f5defa1%5D | 184ms
-hysteria2://f6207505171a5f7e7cb36ae9@158.180.78.108:443?insecure=1&sni=www.bing.com#4Sarina-a2466facc2 | 201ms
-hysteria2://lcukeQcjj91y5esgo4RzHjczY4Dv4UJy@66.42.62.253:443?insecure=1&obfs=salamander&obfs-password=DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY&sni=www.cloudflare.com#%F0%9F%87%B8%F0%9F%87%ACSG_2%7C546KB%2Fs%7CA001-260618%20%5Baea28355e6c2%5D | 219ms
-hysteria2://633bc3be486b646190661ac2387c150a@152.67.115.203:443?insecure=1&obfs=salamander&obfs-password=850a3fb1cd33a28f12d837578ae1a2e7&sni=www.bing.com#%F0%9F%87%A6%F0%9F%87%BAAU_2%7C558KB%2Fs%7CM003-260806%20%5B3c9bb73cc32c%5D | 272ms
-hysteria2://dongtaiwang.com@62.210.124.146:22000/?insecure=1&sni=www.microsoft.com#86ms
+hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443/?insecure=1&sni=vk.com#4FreeIran-54593dfc2e | 82ms
+hysteria2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?insecure=1&sni=maps.google.com#%F0%9F%87%B3%F0%9F%87%B1NL_129%7C541KB%2Fs%7CA004-260618%20%5B37334f5defa1%5D | 110ms
+hysteria2://usqmqUKJFIlCmvkCNSY64L3k@8.209.247.109:443?insecure=1&sni=bing.com#%F0%9F%87%AF%F0%9F%87%B5JP_91%7C747KB%2Fs%7CM003-260806%20%5Bb70bcdb1de3d%5D | 162ms
+hysteria2://7afc60e328294e377a62701d4678e4d0@129.153.202.120:443?insecure=1&sni=www.bing.com#%F0%9F%87%BA%F0%9F%87%B8US_107%7C2.5MB%2Fs%7CA004-260618%20%5B8de2e7e17e56%5D | 194ms
+hysteria2://f6207505171a5f7e7cb36ae9@158.180.78.108:443?insecure=1&sni=www.bing.com#%F0%9F%87%B0%F0%9F%87%B7253614%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me/S... | 202ms
+hysteria2://lcukeQcjj91y5esgo4RzHjczY4Dv4UJy@66.42.62.253:443?insecure=1&obfs=salamander&obfs-password=DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY&sni=www.cloudflare.com#%F0%9F%87%B8%F0%9F%87%ACSG_2%7C546KB%2Fs%7CA001-260618%20%5Baea28355e6c2%5D | 221ms
+hysteria2://633bc3be486b646190661ac2387c150a@152.67.115.203:443?insecure=1&obfs=salamander&obfs-password=850a3fb1cd33a28f12d837578ae1a2e7&sni=www.bing.com#%F0%9F%87%A6%F0%9F%87%BAAU_2%7C558KB%2Fs%7CM003-260806%20%5B3c9bb73cc32c%5D | 292ms
+hysteria2://dongtaiwang.com@62.210.124.146:22000/?insecure=1&sni=www.microsoft.com#92ms
