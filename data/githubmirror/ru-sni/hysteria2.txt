@@ -1,7 +1,7 @@
-hysteria2://Vpndanger%3A23b850500c194c26209ceaf45b697527@45.38.19.76:443?security=tls&obfs=salamander&obfs-password=4c4140ccb4e89dafc64f531869838f1c&insecure=1&pinSHA256=78FC93B57087F5CC23822A9384767C3D9A23AD70EEDAD79151EC17E927D259BA&allowInsecure=1&sni=dl.google.com#4Kian-e441c914bc | 21ms
-hysteria2://github.com/Alvin9999-newpac/fanqiang@62.210.147.2:43115?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7FR_535%7C10.2MB%2Fs%7CR002-260618%2001 | 36ms
-hysteria2://7afc60e328294e377a62701d4678e4d0@129.153.202.120:443?insecure=1&sni=www.bing.com#%F0%9F%87%BA%F0%9F%87%B8US_121%7C1.9MB%2Fs%7CA004-260618%20%5B8de2e7e17e56%5D | 54ms
-hysteria2://dongtaiwang.com@62.210.124.146:22000?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7FR_45%7C614KB%2Fs%7CM003-260806%20%5Baa8c93cc87e1%5D | 111ms
-hysteria2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?insecure=1&sni=maps.google.com#%F0%9F%87%B3%F0%9F%87%B1NL_130%7C605KB%2Fs%7CA004-260618%20%5B37334f5defa1%5D | 125ms
-hysteria2://633bc3be486b646190661ac2387c150a@152.67.115.203:443?insecure=1&obfs=salamander&obfs-password=850a3fb1cd33a28f12d837578ae1a2e7&sni=www.bing.com#%F0%9F%87%A6%F0%9F%87%BAAU_2%7C557KB%2Fs%7CM003-260806%20%5B3c9bb73cc32c%5D | 178ms
-hysteria2://f6207505171a5f7e7cb36ae9@158.180.78.108:443?insecure=1&sni=www.bing.com#4Sarina-a2466facc2 | 201ms
+hysteria2://github.com/Alvin9999-newpac/fanqiang@62.210.147.2:43115?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7FR_535%7C10.2MB%2Fs%7CR002-260618%2001 | 48ms
+hysteria2://Vpndanger%3A23b850500c194c26209ceaf45b697527@45.38.19.76:443?security=tls&obfs=salamander&obfs-password=4c4140ccb4e89dafc64f531869838f1c&insecure=1&pinSHA256=78FC93B57087F5CC23822A9384767C3D9A23AD70EEDAD79151EC17E927D259BA&allowInsecure=1&sni=dl.google.com#4Kian-e441c914bc | 53ms
+hysteria2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?insecure=1&sni=maps.google.com#%F0%9F%87%B3%F0%9F%87%B1NL_130%7C605KB%2Fs%7CA004-260618%20%5B37334f5defa1%5D | 114ms
+hysteria2://dongtaiwang.com@62.210.124.146:22000?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7FR_45%7C614KB%2Fs%7CM003-260806%20%5Baa8c93cc87e1%5D | 115ms
+hysteria2://f6207505171a5f7e7cb36ae9@158.180.78.108:443?insecure=1&sni=www.bing.com#4Sarina-a2466facc2 | 160ms
+hysteria2://7afc60e328294e377a62701d4678e4d0@129.153.202.120:443?insecure=1&sni=www.bing.com#%F0%9F%87%BA%F0%9F%87%B8US_121%7C1.9MB%2Fs%7CA004-260618%20%5B8de2e7e17e56%5D | 187ms
+hysteria2://633bc3be486b646190661ac2387c150a@152.67.115.203:443?insecure=1&obfs=salamander&obfs-password=850a3fb1cd33a28f12d837578ae1a2e7&sni=www.bing.com#%F0%9F%87%A6%F0%9F%87%BAAU_1%7C1.5MB%2Fs%20%7C%20%E7%A6%8F%E5%88%A9%E5%A7%AC%3A%20https%3A%2F%2Ft.me%2Ffuliji_Arrest | 220ms
